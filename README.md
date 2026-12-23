@@ -27,6 +27,28 @@ A first-pass Master Loot helper for World of Warcraft: Forever (Interface 16001)
 - `/fl settings` opens settings. `/fl history` opens the addon window with recent history.
 - Drag the bottom-right corner to resize the window and its contents proportionally. Its size and position are remembered.
 
+## Feature showcase
+
+### Loot and rolls
+Track rolls and award loot from the item list. This example shows an MS roll in test mode, ordered by +1 priority.
+
+![Loot list showing an active main spec roll in test mode](screenshots/loot-roll.png)
+
+### Loot history
+Expand a player and an item to see award details, or filter the list by player.
+
+![Loot history showing a player's expanded item and award details](screenshots/loot-history.png)
+
+### MS>OS+1
+View and adjust each player's +1 count, or reset the list.
+
+![MS greater than OS plus one tab with player counts and adjustment buttons](screenshots/ms-os-plus-one.png)
+
+### Settings
+Configure bank and disenchanter characters, the roll timer, and the loot threshold.
+
+![Settings window showing character fields, roll timer, and loot threshold buttons](screenshots/settings.png)
+
 ## Important limitations in this first pass
 - **One active roll at a time.** Plain `/roll` system messages do not identify which item they belong to. The addon blocks starting a second roll until the first is resolved/cleared, avoiding cross-attribution.
 - **Roll parsing is English-client dependent** and should be tested with the exact system message format on your client.
