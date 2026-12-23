@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: ForeverLoot
+## Notes: Master loot roll tracking and distribution for WoW Forever.
+## Author: OpenAI
+## Version: 0.2.0
+## SavedVariables: ForeverLootDB
+## OptionalDeps: EllesmereUI
+
+ForeverLoot.lua
